@@ -1,6 +1,6 @@
 {
   repo = "https://charts.bitnami.com/bitnami/";
   chart = "postgresql";
-  version = "18.12.31";
-  chartHash = "sha256-L8X4s89uirWId2z4S1mEUux3y8NeHuMJtl0d4aJC5vw=";
+  version = "18.12.32";
+  chartHash = "sha256-OGSOdeY356cy+erDMU0LJUnf9cqq+ERrm9bjfnQdcxs=";
 }
