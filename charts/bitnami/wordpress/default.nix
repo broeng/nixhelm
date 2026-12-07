@@ -1,6 +1,6 @@
 {
   repo = "https://charts.bitnami.com/bitnami/";
   chart = "wordpress";
-  version = "34.2.14";
-  chartHash = "sha256-9C2xlKdZex8WkBJ/n1ghP68945DoaU79SVklYHkBn1Q=";
+  version = "34.2.15";
+  chartHash = "sha256-XO0mu1uJulzuxfsMpX02yxP0NF7lsM5MW0qi//qZHA8=";
 }
