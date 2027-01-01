@@ -1,6 +1,6 @@
 {
   repo = "https://charts.bitnami.com/bitnami/";
   chart = "valkey";
-  version = "7.0.2";
-  chartHash = "sha256-PUwXuDUytaI6CFMaNkR+SOvJ6GGSY2MMxFlHUfC1rJo=";
+  version = "7.0.3";
+  chartHash = "sha256-iPSwPE2Wqi0CjXZJ4FG2k7ORZrL9kufZ+KNy1atZGmg=";
 }
